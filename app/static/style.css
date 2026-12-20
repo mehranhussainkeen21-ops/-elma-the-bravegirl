@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #2b1055, #7597de);
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #ffd6f6;
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.6;
+}
