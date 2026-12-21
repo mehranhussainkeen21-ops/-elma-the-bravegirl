@@ -1,5 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,17 +13,22 @@
 
 <body>
 
+    <!-- Navigation -->
     <nav>
         <h2>✨ Elma's World</h2>
+
         <div>
             <a href="#home">Home</a>
             <a href="#story">Her Story</a>
             <a href="#adventures">Adventures</a>
             <a href="#courage">Courage</a>
+            <a href="#gallery">Gallery</a>
         </div>
     </nav>
 
+    <!-- Home Section -->
     <section id="home" class="hero">
+
         <p class="welcome">A LITTLE GIRL WITH A BIG DREAM</p>
 
         <h1>Elma – The Brave Girl</h1>
@@ -34,62 +41,140 @@
         <a href="#story" class="main-button">
             Enter Her Magical World ✨
         </a>
+
     </section>
 
+    <!-- Her Story Section -->
     <section id="story" class="section">
-    <h2>🌸 Her Beautiful Story</h2>
 
-    <p>
-        There is a little girl named Elma. She has a beautiful
-        smile, a curious mind, and a heart full of dreams.
-
-        Her journey is filled with love, happiness, discovery,
-        and courage. Every day brings her a new adventure,
-        a new lesson, and countless reasons to smile.
-
-        She is growing, learning, and discovering the beautiful
-        world around her.
-
-        And this is only the beginning of her wonderful story. ❤️
-    </p>
-</section>
-
-    <section id="adventures" class="section">
-        <h2>🏰 Magical Adventures</h2>
-
-        <div class="cards">
-            <div class="card">
-                <h3>🌳 Enchanted Forest</h3>
-            </div>
-            <div class="card">
-            </div>
-        </div>
-    </section>
-    <section id="courage" class="section">
+        <h2>🌸 Her Beautiful Story</h2>
 
         <p>
-            Be kind. Be curious. Be brave.
-            Never stop dreaming, because every great adventure
+            There is a little girl named Elma. She has a beautiful
+            smile, a curious mind, and a heart full of dreams.
+
+            Her journey is filled with love, happiness, discovery,
+            and courage. Every day brings her a new adventure,
+            a new lesson, and countless reasons to smile.
+
+            She is growing, learning, and discovering the beautiful
+            world around her.
+
+            And this is only the beginning of her wonderful story. ❤️
         </p>
+
     </section>
 
+    <!-- Adventures Section -->
+    <section id="adventures" class="section">
+
+        <h2>✨ Magical Adventures</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🌳 Enchanted Forest</h3>
+                <p>
+                    A magical journey through a forest
+                    full of wonders.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>⭐ The Starry Sky</h3>
+                <p>
+                    A little dreamer discovering
+                    the beauty of the stars.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🦋 Butterfly Garden</h3>
+                <p>
+                    A colorful world of friendship
+                    and imagination.
+                </p>
+            </div>
+
+    </section>
+
+        <p>
+        </p>
+
+
+        <h2>📸 Elma's Magical Gallery</h2>
+
+        <p>
+            A little collection of magical places,
+    <section id="gallery" class="section">
+    <!-- Gallery Section -->
+    </section>
+
+            begins with a little dream.
+            Never stop dreaming, because every great adventure
+            beautiful dreams, and wonderful adventures.
+        </p>
+        <div class="gallery">
+
+            <div class="gallery-card">
+                <img
+                    alt="Enchanted Castle">
+
+
+                <p>Where magical dreams begin.</p>
+
+            </div>
+
+            <div class="gallery-card">
+
+                <img
+                    src="{{ url_for('static', filename='images/butterfly-garden.png') }}"
+                    alt="Butterfly Garden">
+
+                <h3>🦋 Butterfly Garden</h3>
+
+                <p>Where beauty and imagination bloom.</p>
+
+            </div>
+
+            <div class="gallery-card">
+
+                <img
+                    src="{{ url_for('static', filename='images/starry-night.png') }}"
+                    alt="Starry Night">
+
+                <h3>⭐ Starry Night</h3>
+
+                <p>Where little dreams reach the stars.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
     <footer>
+
         <p>Made with ❤️ for Elma</p>
+
         <p>Her story. Her dreams. Her magical world.</p>
+
     </footer>
 
     <script src="{{ url_for('static', filename='script.js') }}"></script>
 
 </body>
-</html>            begins with a little dream.
+</html>
+                <h3>🏰 Enchanted Castle</h3>
+                    src="{{ url_for('static', filename='images/enchanted-castle.png') }}"
+
+
+            Be kind. Be curious. Be brave.
+
         <h2>💖 Lessons of Courage</h2>
+    <!-- Courage Section -->
 
-                <p>A colorful world of friendship and imagination.</p>
-                <h3>🦋 Butterfly Garden</h3>
-
-                <p>A magical journey through a forest full of wonders.</p>
-            </div>
-                <p>A little dreamer discovering the beauty of the stars.</p>
-                <h3>⭐ The Starry Sky</h3>
-            <div class="card">
+    <section id="courage" class="section">
+        </div>
 
